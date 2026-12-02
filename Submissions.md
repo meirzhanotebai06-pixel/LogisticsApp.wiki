@@ -16,4 +16,4 @@
 | 11 | 10.11.2026 | [RU](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz11/RU.md) · [KZ](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz11/KZ.md) | Мейржан Ө. |
 | 12 | 17.11.2026 | [RU](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz12/RU.md) · [KZ](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz12/KZ.md) | Мейржан Ө. |
 | 13 | 24.11.2026 | [RU](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz13/RU.md) · [KZ](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz13/KZ.md) | Мейржан Ө. |
-| 14 | | [RU](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz14/RU.md) · [KZ](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz14/KZ.md) | Мейржан Ө. |
+| 14 | 01.12.2026 | [RU](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz14/RU.md) · [KZ](https://github.com/meirzhanotebai06-pixel/LogisticsApp/blob/main/docs/labs/lz14/KZ.md) | Мейржан Ө. |
